@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+    <head th:replace="~{fragments/header :: head}"></head>
+    <body class="d-flex flex-column h-100 bg-light">
+        <main class="flex-shrink-0">
+            <!-- Navigation-->
+            <nav th:replace="~{fragments/header :: navigation}"></nav>
+            <!-- Projects Section-->
+            <section class="py-5">
+                <div class="container px-5 mb-5">
+                    <div class="text-center mb-5">
+                        <h1 class="display-5 fw-bolder mb-0"><span class="text-gradient d-inline">Projects</span></h1>
+                    </div>
+                    <div class="row gx-5 justify-content-center">
+                        <div class="col-lg-11 col-xl-9 col-xxl-8">
+                            <!-- Project Card 1 - Air Quality Dashboard -->
+                            <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
+                                <div class="card-body p-0">
+                                    <div class="d-flex align-items-center">
+                                        <div class="p-5">
+                                            <h2 class="fw-bolder">Air Quality Visualization Dashboard</h2>
+                                            <p class="text-muted mb-2"><small>Team Lead, Backend Developer | 11/2024 – 01/2025</small></p>
+                                            <p class="mb-1">• Flask + Firebase backend with Gemini AI integration for real-time air quality monitoring</p>
+                                            <p class="mb-1">• Achieved &lt;1s visualization latency with Three.js 3D indoor model rendering</p>
+                                            <p class="mb-0">• AI query module with &gt;95% accuracy and &lt;1.5s response time</p>
+                                        </div>
+                                        <img class="img-fluid" th:src="@{/assets/image/AirQuality.png}" alt="Air Quality Dashboard" style="max-width: 300px;" />
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Project Card 2 - Hospital Management -->
+                            <div class="card overflow-hidden shadow rounded-4 border-0">
+                                <div class="card-body p-0">
+                                    <div class="d-flex align-items-center">
+                                        <div class="p-5">
+                                            <h2 class="fw-bolder">Hospital Management System</h2>
+                                            <p class="text-muted mb-2"><small>Team Lead, Backend & Database Developer | 05/2025</small></p>
+                                            <p class="mb-1">• Flask REST API + MySQL backend for patient, appointment, and staff workflows</p>
+                                            <p class="mb-1">• Optimized to &lt;100ms query latency, sustained 1,000+ concurrent requests/sec</p>
+                                            <p class="mb-0">• Comprehensive error-handling and monitoring for production stability</p>
+                                        </div>
+                                        <img class="img-fluid" th:src="@{/assets/image/Hospital.jpg}" alt="Hospital Management System" style="max-width: 300px;" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Call to action section-->
+            <section class="py-5 bg-gradient-primary-to-secondary text-white">
+                <div class="container px-5 my-5">
+                    <div class="text-center">
+                        <h2 class="display-4 fw-bolder mb-4">Let's build something together</h2>
+                        <a class="btn btn-outline-light btn-lg px-5 py-3 fs-6 fw-bolder" th:href="@{/contact}">Contact me</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- Footer-->
+        <footer th:replace="~{fragments/footer :: footer}"></footer>
+        <!-- Bootstrap core JS-->
+        <div th:replace="~{fragments/footer :: scripts}"></div>
+    </body>
+</html>
